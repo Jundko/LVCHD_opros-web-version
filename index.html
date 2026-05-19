@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Опрос — Пассажирское вагонное депо Омск</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <div>
+    <div class="logo-badge">Опрос 2026</div>
+  </div>
+  <div>
+    <h1>Пассажирское вагонное депо Омск</h1>
+    <div class="subtitle">Оценки «1» по всем вопросам — детализация по подразделениям</div>
+  </div>
+</header>
+
+<div class="stats-bar">
+  <div class="stat-cell"><span class="val" id="stat-total">197</span><span class="lbl">Всего участников</span></div>
+  <div class="stat-cell"><span class="val" id="stat-subdivs">23</span><span class="lbl">Подразделений</span></div>
+  <div class="stat-cell"><span class="val" id="stat-questions">35</span><span class="lbl">Вопросов</span></div>
+  <div class="stat-cell"><span class="val" id="stat-ones">—</span><span class="lbl">Оценок «1» (всего)</span></div>
+  <div class="stat-cell"><span class="val" id="stat-pos" style="color:var(--green)">—</span><span class="lbl" id="lbl-pos-pct">Положительных (3–6)</span></div>
+  <div class="stat-cell"><span class="val" id="stat-neg" style="color:var(--accent2)">—</span><span class="lbl" id="lbl-neg-pct">Негативных (1–2)</span></div>
+</div>
+
+<div class="main">
+  <div class="sidebar">
+    <h3>Подразделение</h3>
+    <button class="filter-btn active" data-subdiv="__all__">
+      <span class="dot"></span>
+      <span>Все подразделения</span>
+      <span class="cnt" id="cnt-all">197</span>
+    </button>
+    <div id="subdiv-list"></div>
+  </div>
+
+  <div class="content" id="content">
+    <div class="empty-msg">Загрузка...</div>
+  </div>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
